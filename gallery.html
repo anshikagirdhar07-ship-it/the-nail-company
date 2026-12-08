@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | The Nail Company</title>
+  <meta name="description" content="Photos of real nail designs by The Nail Company.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="The Nail Company logo"></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="academy.html">Academy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn">Book Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Work</h1>
+      <p>Real designs on real clients. Click a photo to see it bigger.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="french">French</button>
+        <button class="filter-btn" data-filter="art">Nail Art</button>
+        <button class="filter-btn" data-filter="shine">Chrome &amp; Ombre</button>
+        <button class="filter-btn" data-filter="colour">Colours</button>
+      </div>
+      <div class="gallery">
+      <img src="images/gallery-french-1.jpg" alt="Black French tip nails" data-category="french">
+      <img src="images/gallery-french-2.jpg" alt="White French tips with a small flower" data-category="french">
+      <img src="images/gallery-french-3.jpg" alt="Soft white French nails" data-category="french">
+      <img src="images/gallery-art-1.jpg" alt="Hand-painted nail art" data-category="art">
+      <img src="images/gallery-art-2.jpg" alt="Floral nail art" data-category="art">
+      <img src="images/gallery-art-3.jpg" alt="Galaxy nail art on dark nails" data-category="art">
+      <img src="images/gallery-shine-1.jpg" alt="Pink chrome nails" data-category="shine">
+      <img src="images/gallery-shine-2.jpg" alt="Silver chrome nails" data-category="shine">
+      <img src="images/gallery-ombre-1.jpg" alt="Blue ombre nails" data-category="shine">
+      <img src="images/gallery-colour-1.jpg" alt="Pastel yellow nails" data-category="colour">
+      <img src="images/gallery-colour-2.jpg" alt="Deep wine red nails" data-category="colour">
+      <img src="images/gallery-colour-3.jpg" alt="Classic red almond nails" data-category="colour">
+      </div>
+      <p class="note" style="text-align:center">Want to see more? Follow us on <a href="https://www.instagram.com/thenailcompanyofficial/" target="_blank">Instagram @thenailcompanyofficial</a>.</p>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox">
+    <span id="closeLightbox">&times;</span>
+    <img id="lightboxImg" alt="">
+  </div>
+
+  <section class="cta">
+    <div class="container">
+      <h2>Love what you see?</h2>
+      <p>Book your own set today.</p>
+      <a href="contact.html" class="btn">Book Now</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo"><img src="images/logo.png" alt="The Nail Company logo"></div>
+        <p>Nails, Mani-Pedi, Eyelash Extensions and a Nail Art Academy. Beautiful nails, beautifully done.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services &amp; Prices</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit Us</h3>
+        <p>1st Floor, DSS Shop No. 214, New Market Extension Market, Huda Colony, Sector 46, Gurugram, Haryana 122003</p>
+        <p>Phone: <a href="tel:+916239438892">062394 38892</a></p>
+        <p>WhatsApp: <a href="https://wa.me/918076964470" target="_blank">+91 80769 64470</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/thenailcompanyofficial/" target="_blank">@thenailcompanyofficial</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> The Nail Company. Website made as a student project (IIMB Web Development).</p>
+  </footer>
+
+  <a href="https://wa.me/918076964470" target="_blank" class="whatsapp-float">Chat on WhatsApp</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

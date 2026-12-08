@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | The Nail Company</title>
+  <meta name="description" content="Book an appointment at The Nail Company, Sector 46, Gurugram.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="The Nail Company logo"></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="academy.html">Academy</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="btn">Book Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Book Your Appointment</h1>
+      <p>Fill the form and we will continue the chat on WhatsApp</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container grid-2" style="align-items:start">
+      <form id="bookingForm">
+        <h2>Booking Form</h2>
+        <label for="name">Your Name *</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+        <label for="service">Service</label>
+        <select id="service">
+          <option>Nail Extensions</option>
+          <option>Gel Overlay</option>
+          <option>Colour</option>
+          <option>French</option>
+          <option>Ombre</option>
+          <option>Nail Art</option>
+          <option>Manicure / Pedicure</option>
+          <option>Eyelash Extensions</option>
+          <option>Academy Enquiry</option>
+          <option>Other</option>
+        </select>
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Tell us about the design you want"></textarea>
+        <button type="submit" class="btn">Send on WhatsApp</button>
+        <p class="note">When you press the button, WhatsApp opens with your details filled in. Just press send.</p>
+      </form>
+
+      <div class="info-box">
+        <h3>Salon Details</h3>
+        <p><strong>Address:</strong><br>1st Floor, DSS Shop No. 214, New Market Extension Market, Huda Colony, Sector 46, Gurugram, Haryana 122003</p>
+        <p><strong>Phone:</strong> <a href="tel:+916239438892">062394 38892</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/918076964470" target="_blank">+91 80769 64470</a></p>
+        <p><strong>Instagram:</strong> <a href="https://www.instagram.com/thenailcompanyofficial/" target="_blank">@thenailcompanyofficial</a></p>
+        <p><strong>Website:</strong> <a href="https://thenailcompany.co.in" target="_blank">thenailcompany.co.in</a></p>
+        <p><strong>Timings:</strong> Please call or WhatsApp to confirm today's timings.</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=The+Nail+Company+DSS+Shop+214+Sector+46+Gurugram" target="_blank" class="btn" style="margin-top:6px">Get Directions</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-light">
+    <div class="container map-box">
+      <h2 class="section-title">Find Us on the Map</h2>
+      <p class="section-sub">Sector 46, Gurugram (first floor, the academy is on the second floor).</p>
+      <iframe src="https://www.google.com/maps?q=The+Nail+Company+DSS+Shop+214+Sector+46+Gurugram&output=embed" title="Map showing The Nail Company in Sector 46 Gurugram" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo"><img src="images/logo.png" alt="The Nail Company logo"></div>
+        <p>Nails, Mani-Pedi, Eyelash Extensions and a Nail Art Academy. Beautiful nails, beautifully done.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services &amp; Prices</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit Us</h3>
+        <p>1st Floor, DSS Shop No. 214, New Market Extension Market, Huda Colony, Sector 46, Gurugram, Haryana 122003</p>
+        <p>Phone: <a href="tel:+916239438892">062394 38892</a></p>
+        <p>WhatsApp: <a href="https://wa.me/918076964470" target="_blank">+91 80769 64470</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/thenailcompanyofficial/" target="_blank">@thenailcompanyofficial</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> The Nail Company. Website made as a student project (IIMB Web Development).</p>
+  </footer>
+
+  <a href="https://wa.me/918076964470" target="_blank" class="whatsapp-float">Chat on WhatsApp</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
